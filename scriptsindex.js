@@ -1,7 +1,4 @@
 document.addEventListener('DOMContentLoaded', function(){
-
-    if (window.innerWidth < 1000) {
-
         var components = document.querySelectorAll('.gallery');
 
         for(let i = 0; i < components.length; i++){
@@ -30,4 +27,4 @@ document.addEventListener('DOMContentLoaded', function(){
             });
         }
     }
-});
+);
