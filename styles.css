@@ -1,0 +1,489 @@
+body{
+    background-color: #f0f7f1;
+    margin: 0;
+}
+header{
+    background-color: #008668;
+    border-bottom: 5px dashed black;
+    position: relative;
+}
+.brandname{
+    display: none;
+}
+.animatedscissors{
+    position: absolute;
+    width: 15%;
+    height: auto;
+    bottom: -260px;
+    left: 0;
+    animation-name: cutting;
+    animation-duration: 6s;
+    animation-timing-function: linear;
+    animation-direction: normal;
+    animation-fill-mode: forwards;
+    animation-play-state: running;
+    animation-iteration-count: infinite;
+}
+@keyframes cutting {
+    0% {
+        left: -50%;
+    }
+    30% {
+        left: 110%;
+    }
+    100% {
+        left: 110%;
+    }
+}
+.animatedscissors2{
+    display: none;
+}
+header img{
+    width: 20rem;
+    display: block;
+    margin: 0 auto;
+}
+nav{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1rem;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-bottom: 2rem;
+}
+nav a {
+    position: relative;
+    display: block;
+    background-color: white;
+    padding: 1.5rem;
+    margin: 1rem;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 1000;
+    font-size: 25px;
+    text-decoration: none;
+    text-align: center;
+    color: black;
+    background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='19' ry='19' stroke='%23333' stroke-width='10' stroke-dasharray='15%2c 15' stroke-dashoffset='12' stroke-linecap='square'/%3e%3c/svg%3e");
+    border-radius: 19px;
+    margin-bottom: 1rem;
+}
+nav a::before,
+nav a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 19px;
+    pointer-events: none;
+    transition: opacity 0.3s ease-in-out;
+}
+nav a::before {
+    background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='19' ry='19' stroke='%23333' stroke-width='10' stroke-dasharray='15%2c 15' stroke-dashoffset='12' stroke-linecap='square'/%3e%3c/svg%3e");
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+nav a::after {
+    background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='19' ry='19' stroke='%23333' stroke-width='10' stroke-dasharray='3' stroke-dashoffset='12' stroke-linecap='square'/%3e%3c/svg%3e");
+    opacity: 0;
+}
+nav a:hover::before {
+    opacity: 0;
+    transition: none;
+}
+nav a:hover::after {
+    opacity: 1;
+}
+.currentpage{
+    background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='19' ry='19' stroke='%237020B8' stroke-width='10' stroke-dasharray='3' stroke-dashoffset='12' stroke-linecap='square'/%3e%3c/svg%3e");
+    border-radius: 19px;
+    opacity: 1;
+}
+.currentpage::before, .currentpage::after {
+    display: none;
+}
+main{
+    background-color: #8fd2cb;
+    padding: 2rem;
+    font-family: 'Courier New', Courier, monospace;
+}
+.stairs{
+    background-color: white;
+    border: 5px dashed black;
+    text-align: right;
+    margin-left: 10%;
+    margin-right: 10%;
+    position: relative;
+    padding-right: 5px;
+    font-size: 30px;
+}
+.sophhead {
+    position: absolute;
+    bottom: -100px;
+    left: -120px;
+}
+.scissorsstatic{
+    position: absolute;
+    bottom: -270px;
+    left: -60px;
+}
+.sophhead img, .scissorsstatic img{
+    width: 400px;
+    height: auto;
+    display: block;
+}
+.gallery {
+    position: relative;
+}
+.item {
+    display: none;
+}
+.item.active {
+    display: block;
+}
+.arrows{
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+}
+.arrow {
+    cursor: pointer;
+    display: block;
+    width: 200px;
+    height: 100px;
+}
+.arrow.left {
+    left: 10px;
+    background-image: url(images/leftarrow.svg);
+}
+.arrow.right{
+    right: 10px;
+    background-image: url(images/rightarrow.svg);
+}
+.arrow.left:hover{
+    background-image: url(images/leftarrowdark.svg);
+}
+.arrow.right:hover {
+    background-image: url(images/rightarrowdark.svg);
+}
+.slide img{
+    border: 5px dashed;
+}
+.slide{
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+}
+.about{
+    margin-left: 10%;
+    margin-right: 10%;
+}
+.about div{
+    margin-top: 2rem;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 1000;
+    border: 5px dashed black;
+}
+.about h1{
+    text-align: center;
+    font-size: 3rem;
+}
+.about p{
+    font-size: 1.5rem;
+}
+.aboutblurb{
+    padding: 1rem;
+    background-color: white;
+}
+.about img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.aboutimage{
+    height: auto;
+}
+.aboutheader{
+    background-color: white;
+}
+.contact{
+    margin-top: 2rem;
+}
+.contact div:not(.personal, .business){
+    background-color: white;
+    border: 5px dashed black;
+    padding: 1rem;
+    padding-bottom: 2rem;
+    text-align: center;
+    font-size: 1rem;
+    width: 70%;
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 2rem;
+}
+.contact img{
+    width: 50%;
+    padding: 2rem;
+}
+.bookingform{
+    color: white;
+    background-color: #008668;
+    border: 5px dashed black;
+    padding: 1rem;
+}
+.bookingform h1{
+    text-align: center;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 80%;
+    max-width: 700px;
+    margin: 2rem auto;
+    align-items: center;
+}
+form label {
+    width: 100%;
+    text-align: left;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+form input,
+form textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 1rem;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1rem;
+    border: 5px dashed black;
+    border-radius: 15px;
+}
+form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+form button {
+    padding: 1rem 2rem;
+    background-color: #ffffff;
+    border: 5px dashed black;
+    border-radius: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+form button:hover{
+    background-color: #b9b9b9;
+}
+.item h2{
+    background-color: #008668;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 15px;
+    color: white;
+    width: fit-content;
+    margin: 0 auto;
+    margin-bottom: 1rem;
+}
+.namedate{
+    display: flex;
+    justify-content: space-between;
+    font-size: larger;
+    margin-top: -1.5rem;
+}
+@media (min-width:1000px){
+    .headersize{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 75%;
+    margin: 0 auto;
+    }
+    header img{
+        width: 10rem;
+    }
+    nav{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr;
+        margin-left: 0%;
+        margin-right: 0%;
+        margin-bottom: 0rem;
+    }
+    .animatedscissors{
+    bottom: -130px;
+    animation-duration: 12s;
+    }
+    @keyframes cutting {
+        0% {
+            left: -50%;
+        }
+        50% {
+            left: 110%;
+        }
+        100% {
+            left: 110%;
+        }
+    }
+    main{
+        width: 75%;
+        border-left: 5px dashed black;
+        border-right: 5px dashed black;
+        margin: 0 auto;
+        box-sizing: border-box;
+        padding-bottom: 5rem;
+    }
+    .desktopmodifer{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr;
+        align-items: start;
+        gap: 2rem;
+        width: 95%;
+        margin: 0 auto;
+    }
+    .main1{
+        grid-column: 2;
+        grid-row: 1;
+    }
+    .gallerymove{
+        grid-column: 1;
+        grid-row: 1;
+        top:-110px
+    }
+    .slide{
+        margin: 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        width: 100%;
+        gap: 2rem;
+    }
+    .slide img{
+        height: 330px;
+        width: auto;
+    }
+    .arrow{
+        display: none;
+    }
+    .item{
+        display: block;
+    }
+    .m1{
+        grid-column: 1;
+        grid-row: 1;
+    }
+    .m2{
+        grid-column: 2;
+        grid-row: 1/3;
+        align-self: center;
+    }
+    .m3{
+        grid-column: 1;
+        grid-row: 2;
+    }
+    .stairs{
+        margin: 0;
+        position: relative;
+        padding-right: 5px;
+        font-size: 30px;
+        width: 80%;
+        margin-top: 3rem;
+        margin-left: auto;
+    }
+    .sophhead {
+        position: absolute;
+        bottom: -100px;
+        left: -120px;
+    }
+    .scissorsstatic{
+        position: absolute;
+        bottom: -270px;
+        left: -60px;
+    }
+    .sophhead img, .scissorsstatic img{
+        width: 400px;
+        height: auto;
+        display: block;
+    }
+    .brandname{
+        display: block;
+        background-color: white;
+        border: 5px dashed black;
+        text-align: center;
+        width: 50%;
+        margin-left: auto;
+        margin-right: -2.3rem;
+        margin-top: -2.3rem;
+        font-size: 2rem;
+    }
+    .about{
+        display: grid;
+        grid-template-columns: 50% 1fr;
+        grid-template-rows: 150px 1fr;
+        align-items: start;
+        gap: 2rem;
+        width: 95%;
+        margin: 0 auto;
+        padding-bottom: 10rem;
+    }
+    .aboutimage{
+        grid-column: 1;
+        grid-row: 1;
+    }
+    .aboutheader{
+        grid-column: 2;
+        grid-row: 1;
+    }
+    .aboutblurb{
+        grid-column: 2;
+        grid-row: 2;
+        padding: 4.25rem
+    }
+    .contact{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 300px 360px;
+        gap: 3rem;
+    }
+    .contact img {
+        width: 100px;
+        padding: 1rem;
+    }
+    .insta{
+        grid-column: 1/3;
+        grid-row: 2;
+        justify-self: center;
+        width: 100%;
+        max-width: calc(50% - 4rem);
+    }
+    .phone{
+        grid-column: 1;
+        grid-row: 1;
+    }
+    .email{
+        grid-column: 2;
+        grid-row: 1;
+    }
+    .personal, .business{
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+    .bookingform{
+        width: 80%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    form textarea {
+    min-height: 150px;
+    resize: vertical;
+    }
+    .w1, .w2, .w3, .w4{
+        justify-self: center;
+    }
+    .w1 img, .w2 img, .w3 img, .w4 img{
+        width: 500px;
+        height: auto;
+    }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soph's Cuts</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+</head>
+<body>
+    <header>
+        <div class="headersize">
+            <a href="index.html"><img src="images/sophcutlogo.svg" alt="logo"></a>
+            <nav>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="booking.html " class="currentpage">Booking</a>
+                <a href="work.html">Work</a>
+            </nav> 
+        </div>
+        <div class="animatedscissors">
+            <img src="images/scissorscutting.svg" alt="">
+        </div>
+    </header>
+    <main>
+        <section class="bookingform">
+            <h1>Book a Haircut!</h1>
+            <form action="#" method="post">
+                <label for="name">Name and Phone Number:</label>
+                <input type="text" id="name" name="name" placeholder="Name and phone number" required>
+                <label for="times">Available Times:</label>
+                <textarea id="times" name="times" placeholder="What days and times work for you?" required></textarea>
+                <label for="style">Style of Cut:</label>
+                <textarea id="style" name="style" placeholder="Describe the haircut you're looking for..." required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
